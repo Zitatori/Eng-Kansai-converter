@@ -1,0 +1,50 @@
+meta:
+  dialect: kansai
+  version: 0.1
+  description: "Basic Kansai-style replacements (no markdown fences)"
+
+rules:
+  # 長い表現→短い表現（先に当てる）
+  - pattern: "とても美味しい"
+    replacement: "めっちゃうまい"
+    priority: 95
+
+  # 語彙
+  - pattern: "すごく"
+    replacement: "むっちゃ"
+    priority: 90
+  - pattern: "とても"
+    replacement: "めっちゃ"
+    priority: 85
+  - pattern: "本当"
+    replacement: "ほんま"
+    priority: 80
+  - pattern: "美味しい"
+    replacement: "うまい"
+    priority: 75
+  - pattern: "難しい"
+    replacement: "むずい"
+    priority: 72
+
+  # 文末・語尾
+  - pattern: "だよね\\??"
+    replacement: "やんな"
+    priority: 70
+  - pattern: "だよ\\b"
+    replacement: "やで"
+    priority: 68
+  - pattern: "だね\\b"
+    replacement: "やね"
+    priority: 66
+  - pattern: "でしょう\\?"
+    replacement: "やろ？"
+    priority: 65
+  - pattern: "じゃない\\?"
+    replacement: "ちゃう？"
+    priority: 64
+  - pattern: "じゃない"
+    replacement: "ちゃう"
+    priority: 63
+  - pattern: "です。"
+    replacement: "や。"
+    priority: 60

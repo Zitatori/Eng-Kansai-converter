@@ -1,0 +1,13 @@
+pyproject.toml
+src/dialector/__init__.py
+src/dialector.egg-info/PKG-INFO
+src/dialector.egg-info/SOURCES.txt
+src/dialector.egg-info/dependency_links.txt
+src/dialector.egg-info/entry_points.txt
+src/dialector.egg-info/requires.txt
+src/dialector.egg-info/top_level.txt
+src/dialector/cli/main.py
+src/dialector/core/engine.py
+src/dialector/core/loader.py
+src/dialector/core/translate.py
+src/dialector/web/app.py

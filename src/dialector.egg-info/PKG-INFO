@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: dialector
+Version: 0.1.0
+Summary: English → Kansai Japanese dialect converter
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: PyYAML>=6.0
+Requires-Dist: regex>=2024.4
+Requires-Dist: streamlit>=1.37
+Requires-Dist: transformers>=4.42
+Requires-Dist: sentencepiece>=0.2
+Requires-Dist: torch>=2.3

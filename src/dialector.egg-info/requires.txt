@@ -1,0 +1,6 @@
+PyYAML>=6.0
+regex>=2024.4
+streamlit>=1.37
+transformers>=4.42
+sentencepiece>=0.2
+torch>=2.3

@@ -1,0 +1,7 @@
+# Dialector — English → Kansai Converter
+
+Minimal demo that translates English to Japanese and converts it into Kansai dialect.
+
+## Setup
+```bash
+pip install -e .
